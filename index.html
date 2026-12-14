@@ -394,8 +394,8 @@
           <div class="timer-subject-row">
             <label for="subjectSelect">目前讀書科目：</label>
             <select id="subjectSelect">
-              <option value="人工智慧概論">人工智慧概論</option>
-              <option value="資訊科技與應用">資訊科技與應用</option>
+              <option value="微積分">微積分</option>
+              <option value="會計學">會計學</option>
               <option value="經濟學原理">經濟學原理</option>
               <option value="英文／通識">英文／通識</option>
             </select>
@@ -438,8 +438,8 @@
           <form class="todo-form" id="todoForm">
             <input type="text" id="todoInput" placeholder="輸入作業或複習項目（例如：讀經濟學 Ch.5）" required />
             <select id="todoSubject" aria-label="選擇科目">
-              <option value="人工智慧概論">人工智慧概論</option>
-              <option value="資訊科技與應用">資訊科技與應用</option>
+              <option value="微積分">微積分</option>
+              <option value="會計學">會計學</option>
               <option value="經濟學原理">經濟學原理</option>
               <option value="其他">其他</option>
             </select>
@@ -472,17 +472,17 @@
   </main>
 
   <script>
-    const STORAGE_KEY = 'ndhu_pomodoro_v1';
+    const STORAGE_KEY = 'ndhu_pomodoro_v2';
 
     const defaultState = {
       todos: [
-        { id: 1, text: '複習人工智慧概論期末重點', subject: '人工智慧概論', done: false },
+        { id: 1, text: '複習微積分極限與導數重點', subject: '微積分', done: false },
         { id: 2, text: '練習經濟學原理供需彈性習題', subject: '經濟學原理', done: false },
-        { id: 3, text: '上傳資訊科技與應用簡報至 Moodle', subject: '資訊科技與應用', done: true }
+        { id: 3, text: '完成會計學分錄與試算表練習', subject: '會計學', done: true }
       ],
       studyMinutes: {
-        '人工智慧概論': 50,
-        '資訊科技與應用': 25,
+        '微積分': 50,
+        '會計學': 25,
         '經濟學原理': 50,
         '英文／通識': 0
       },
