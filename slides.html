@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>簡報｜專注讀書番茄鐘 × 待辦與時間統計</title>
+  <title>簡報｜專注讀書番茄鐘 × 待辦管理與學習時間儀表板</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -47,7 +47,7 @@
 
     .slide {
       position: absolute; width: 100%; height: 100%;
-      padding: 48px 64px 72px;
+      padding: 44px 60px 68px;
       background: var(--color-bg);
       display: flex; flex-direction: column; justify-content: center;
       opacity: 0; visibility: hidden; transition: opacity 0.3s ease;
@@ -57,7 +57,7 @@
     .slide-header {
       display: flex; justify-content: space-between; align-items: center;
       font-size: 0.9rem; color: var(--color-muted);
-      margin-bottom: 18px; border-bottom: 1px solid var(--color-border); padding-bottom: 10px;
+      margin-bottom: 16px; border-bottom: 1px solid var(--color-border); padding-bottom: 10px;
     }
 
     .tag {
@@ -66,25 +66,25 @@
       font-weight: 700; font-size: 0.85rem;
     }
 
-    .slide-content { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+    .slide-content { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
     .hero-slide { text-align: center; align-items: center; }
 
-    h1 { font-size: clamp(1.9rem, 3.8vw, 3rem); color: var(--color-primary); line-height: 1.2; font-weight: 700; }
-    h2 { font-size: clamp(1.45rem, 2.7vw, 2.15rem); color: var(--color-primary); font-weight: 700; }
-    .subtitle { font-size: clamp(1rem, 1.5vw, 1.25rem); color: var(--color-muted); max-width: 780px; }
+    h1 { font-size: clamp(1.85rem, 3.6vw, 2.85rem); color: var(--color-primary); line-height: 1.2; font-weight: 700; }
+    h2 { font-size: clamp(1.4rem, 2.6vw, 2.1rem); color: var(--color-primary); font-weight: 700; }
+    .subtitle { font-size: clamp(1rem, 1.5vw, 1.25rem); color: var(--color-muted); max-width: 820px; }
 
-    .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .cards-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; align-items: center; }
+    .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .cards-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; align-items: center; }
 
-    .card { background: var(--color-card); border: 1px solid var(--color-border); border-radius: 14px; padding: 22px; }
-    .card h3 { font-size: 1.12rem; color: var(--color-primary); margin-bottom: 8px; }
-    .card p, .card li { font-size: 0.96rem; color: var(--color-muted); line-height: 1.6; }
+    .card { background: var(--color-card); border: 1px solid var(--color-border); border-radius: 14px; padding: 20px; }
+    .card h3 { font-size: 1.08rem; color: var(--color-primary); margin-bottom: 8px; }
+    .card p, .card li { font-size: 0.94rem; color: var(--color-muted); line-height: 1.58; }
 
-    ul.clean { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
+    ul.clean { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
 
     .chart-wrap {
       background: var(--color-card); border: 1px solid var(--color-border);
-      border-radius: 14px; padding: 18px; height: 270px;
+      border-radius: 14px; padding: 16px; height: 270px;
     }
 
     .nav-controls {
@@ -108,7 +108,7 @@
       .slide-deck { position: static; width: 100%; height: auto; max-width: none; max-height: none; overflow: visible; }
       .slide {
         position: relative; opacity: 1 !important; visibility: visible !important;
-        width: 1280px; height: 720px; page-break-after: always; break-after: page; padding: 48px 64px;
+        width: 1280px; height: 720px; page-break-after: always; break-after: page; padding: 44px 60px;
       }
       .slide:last-child { page-break-after: auto; break-after: auto; }
     }
@@ -121,10 +121,10 @@
     <section class="slide active">
       <div class="slide-content hero-slide">
         <span class="tag">GC__1480AB 資訊科技與應用AB｜期末專題</span>
-        <h1>專注讀書番茄鐘 × 待辦與時間統計</h1>
+        <h1>專注讀書番茄鐘 × 待辦管理與學習時間儀表板</h1>
         <p class="subtitle">
-          自己每天讀書會用到的時間管理網頁：<br />
-          整合「番茄鐘倒數、各科待辦清單、本機儲存與讀書時間圖表」
+          自己每天讀書會用到的效率工作台：<br />
+          整合「環形倒數計時、專注白噪音、任務優先篩選、逐筆紀錄與雙圖表分析」
         </p>
         <p style="margin-top: 16px; font-weight: 600; color: var(--color-primary);">
           報告人：白承潤（411534013）｜2026 年 12 月
@@ -135,22 +135,22 @@
     <section class="slide">
       <div class="slide-header">
         <span>01｜製作動機</span>
-        <span>專注讀書番茄鐘 × 待辦與時間統計</span>
+        <span>專注讀書番茄鐘 × 待辦管理與學習時間儀表板</span>
       </div>
       <div class="slide-content">
-        <h2>為什麼自己做一個讀書網頁？</h2>
+        <h2>做一個真正取代雜亂 App 的讀書工具</h2>
         <div class="cards-3">
           <div class="card">
-            <h3>少滑手機更專心</h3>
-            <p>很多手機計時 App 充滿廣告或要付費，自己寫的單頁網頁打開就能直接開始專注 25 分鐘。</p>
+            <h3>減少手機干擾</h3>
+            <p>許多計時器 App 充滿廣告或功能需要訂閱；自己做的單頁網頁無廣告，在宿舍或圖書館打開就能馬上專心。</p>
           </div>
           <div class="card">
-            <h3>作業與計時放一起</h3>
-            <p>左邊選好科目開始倒數、右邊直接看今天要交的作業與完成度，不用在好幾個工具間切換。</p>
+            <h3>自由擴充自己的科目</h3>
+            <p>預設微積分、會計學、經濟學、統計學與英文，也能隨時新增新科目，並讓待辦一鍵聯動切換計時科目。</p>
           </div>
           <div class="card">
-            <h3>時間累積看得見</h3>
-            <p>每次完成一輪就自動記進各科統計表，還會畫出圖表並可匯出 CSV，檢視自己把時間花在哪。</p>
+            <h3>讀書紀錄可匯出分析</h3>
+            <p>每一輪專注都會留下時間戳記與科目明細，支援一鍵匯出 UTF-8 CSV 帶回 Excel 做長期統計。</p>
           </div>
         </div>
       </div>
@@ -158,34 +158,34 @@
 
     <section class="slide">
       <div class="slide-header">
-        <span>02｜三大核心功能</span>
-        <span>專注讀書番茄鐘 × 待辦與時間統計</span>
+        <span>02｜計時與專注體驗</span>
+        <span>專注讀書番茄鐘 × 待辦管理與學習時間儀表板</span>
       </div>
       <div class="slide-content">
-        <h2>極簡但完整的功能設計</h2>
+        <h2>環形倒數＋內建 Web Audio 專注白噪音</h2>
         <div class="cards-3">
           <div class="card">
-            <h3>1. 番茄鐘計時器</h3>
+            <h3>多種專注時長</h3>
             <ul class="clean">
-              <li>25 分專注 / 5 分短休 / 15 分長休。</li>
-              <li>瀏覽器分頁標題同步顯示倒數。</li>
-              <li>結束時使用 Web Audio 提示音提醒。</li>
+              <li>25 分標準 / 50 分深度 / 5 分短休 / 15 分長休。</li>
+              <li>支援自訂分鐘數（1–120 分）與「5 秒演示」。</li>
+              <li>SVG 圓環動態進度條與分頁標題同步倒數。</li>
             </ul>
           </div>
           <div class="card">
-            <h3>2. 科目待辦清單</h3>
+            <h3>純前端專注白噪音</h3>
             <ul class="clean">
-              <li>可標記科目（微積分、會計學、經濟學等）。</li>
-              <li>勾選完成立即更新「待辦完成率」。</li>
-              <li>存在 <code>localStorage</code>，重開不消失。</li>
+              <li>以瀏覽器 Web Audio API 即時合成柔和環境音。</li>
+              <li>不需依賴外部音樂檔或網路串流。</li>
+              <li>計時結束自動播放溫和提醒音。</li>
             </ul>
           </div>
           <div class="card">
-            <h3>3. 圖表與深色模式</h3>
+            <h3>每日讀書目標進度</h3>
             <ul class="clean">
-              <li>Chart.js 即時統計各科專注分鐘數。</li>
-              <li>支援一鍵切換護眼「深色模式」。</li>
-              <li>支援一鍵下載 UTF-8 CSV 讀書紀錄。</li>
+              <li>可自行設定每日專注分鐘目標（如 150 分）。</li>
+              <li>進度條與達成百分比隨每次完成即時推進。</li>
+              <li>支援一鍵切換夜間護眼深色模式。</li>
             </ul>
           </div>
         </div>
@@ -194,17 +194,43 @@
 
     <section class="slide">
       <div class="slide-header">
-        <span>03｜資料視覺化展示</span>
-        <span>專注讀書番茄鐘 × 待辦與時間統計</span>
+        <span>03｜任務管理與聯動</span>
+        <span>專注讀書番茄鐘 × 待辦管理與學習時間儀表板</span>
       </div>
       <div class="slide-content">
-        <h2>把累積專注時間轉成清楚的圖表</h2>
+        <h2>從「記待辦」到「立刻開始讀」</h2>
+        <div class="cards-2">
+          <div class="card">
+            <h3>優先級標記與篩選</h3>
+            <ul class="clean">
+              <li>可標記任務為「緊急」或「一般」，並依「全部 / 未完成 / 已完成」篩選。</li>
+              <li>每項待辦都附帶「專注這科」按鈕，點一下直接把計時器切到該科目。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>本機資料持久保存</h3>
+            <ul class="clean">
+              <li>透過 <code>localStorage</code> 保存自訂科目、待辦清單、逐筆專注歷史與深色設定。</li>
+              <li>重整頁面或關閉瀏覽器後資料依然完整保留。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-header">
+        <span>04｜雙圖表時間分析</span>
+        <span>專注讀書番茄鐘 × 待辦管理與學習時間儀表板</span>
+      </div>
+      <div class="slide-content">
+        <h2>看清每一科投入的真實時間（Chart.js）</h2>
         <div class="cards-2">
           <div class="card">
             <ul class="clean">
-              <li><strong>資料不流失：</strong>所有待辦事項與專注分鐘數自動保存在瀏覽器 <code>localStorage</code>。</li>
-              <li><strong>跨軟體整理：</strong>點「匯出讀書紀錄 CSV」可用 Excel 繼續整理每週讀書趨勢。</li>
-              <li><strong>方便現場展示：</strong>內建「5 秒演示模式」與「模擬完成 25 分鐘」，上台不用等 25 分鐘就能看到完整流程！</li>
+              <li><strong>長條圖（各科總分鐘）</strong>：快速比較哪一科讀最多、哪一科還需要補強。</li>
+              <li><strong>圓餅圖（時間佔比）</strong>：檢視時間分配是否均衡，避免只讀喜歡的科目。</li>
+              <li><strong>逐筆明細表＋CSV 匯出</strong>：列出每次完成時間點，匯出 UTF-8 BOM CSV 用 Excel 開啟不亂碼。</li>
             </ul>
           </div>
           <div class="chart-wrap">
@@ -216,23 +242,23 @@
 
     <section class="slide">
       <div class="slide-header">
-        <span>04｜製作收穫</span>
-        <span>專注讀書番茄鐘 × 待辦與時間統計</span>
+        <span>05｜學習收穫</span>
+        <span>專注讀書番茄鐘 × 待辦管理與學習時間儀表板</span>
       </div>
       <div class="slide-content">
-        <h2>從課堂工具到自己日常使用的網頁</h2>
+        <h2>把課堂學到的資訊工具整合在同一個作品</h2>
         <div class="cards-3">
           <div class="card">
-            <h3>前端互動與儲存</h3>
-            <p>學會把計時狀態、待辦清單與 <code>localStorage</code> 串在一起，做出真正能保留個人紀錄的網頁。</p>
+            <h3>資料結構與保存</h3>
+            <p>學習以結構化陣列記錄時間戳記與任務狀態，搭配 <code>localStorage</code> 持久化個人紀錄。</p>
           </div>
           <div class="card">
-            <h3>資料呈現與匯出</h3>
-            <p>結合 Chart.js 圖表與 UTF-8 BOM CSV 匯出，解決中文在 Excel 開啟容易亂碼的問題。</p>
+            <h3>視覺化與試算表銜接</h3>
+            <p>整合 Chart.js 雙圖表與標準 CSV 匯出，串聯網頁即時呈現與 Excel 後續分析。</p>
           </div>
           <div class="card">
-            <h3>Git 與 GitHub Pages</h3>
-            <p>透過 Git 版本控管並部署到 GitHub Pages，在宿舍電腦、手機與教室電腦都能直接開啟使用。</p>
+            <h3>Git 與雲端部署</h3>
+            <p>使用 Git 記錄每次功能疊代並透過 GitHub Pages 部署，任何裝置開網址都能用。</p>
           </div>
         </div>
       </div>
@@ -243,8 +269,8 @@
         <span class="tag">Live Demo</span>
         <h1>實際操作示範</h1>
         <p class="subtitle">
-          切換至部署於 GitHub Pages 的網頁，<br />
-          現場操作 5 秒計時結束提示音、新增待辦事項與各科圖表即時更新！
+          切換至部署於 GitHub Pages 的網頁，現場示範：<br />
+          開啟白噪音、5 秒倒數、新增科目與待辦聯動、雙圖表與 CSV 匯出！
         </p>
         <div class="card" style="padding: 16px 28px;">
           <p style="font-weight: 700; color: var(--color-secondary);">
@@ -258,7 +284,7 @@
 
   <div class="nav-controls">
     <button class="nav-btn" type="button" onclick="prevSlide()" aria-label="上一頁">←</button>
-    <span class="slide-counter"><span id="current">1</span> / <span id="total">6</span></span>
+    <span class="slide-counter"><span id="current">1</span> / <span id="total">7</span></span>
     <button class="nav-btn" type="button" onclick="nextSlide()" aria-label="下一頁">→</button>
     <a class="back-link" href="index.html">回到作品網頁</a>
   </div>
@@ -288,11 +314,11 @@
     new Chart(document.getElementById('slideStudyChart').getContext('2d'), {
       type: 'bar',
       data: {
-        labels: ['微積分', '會計學', '經濟學原理', '英文／通識'],
+        labels: ['微積分', '會計學', '經濟學原理', '統計學', '英文／通識'],
         datasets: [{
           label: '專注分鐘數',
-          data: [50, 25, 50, 0],
-          backgroundColor: ['#1E3A8A', '#0284C7', '#059669', '#A16207'],
+          data: [50, 25, 50, 25, 0],
+          backgroundColor: ['#1E3A8A', '#0284C7', '#059669', '#D97706', '#7C3AED'],
           borderRadius: 6
         }]
       },
